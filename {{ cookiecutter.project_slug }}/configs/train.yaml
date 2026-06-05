@@ -1,0 +1,13 @@
+# Training configuration. Everything that might change between runs lives here,
+# not hardcoded in the source. Phase 3 builds heavily on this idea.
+seed: 42
+test_size: 0.2
+
+model:
+  # Inverse regularisation strength for LogisticRegression.
+  C: 1.0
+  max_iter: 1000
+
+paths:
+  model_out: models/model.joblib
+  report_out: reports/classification_report.txt

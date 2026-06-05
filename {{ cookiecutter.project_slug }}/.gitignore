@@ -1,0 +1,31 @@
+# Environments
+.venv/
+venv/
+
+# Python caches / build
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+dist/
+build/
+*.egg-info/
+
+# ML artifacts — these belong in DVC / MLflow, never in git
+data/raw/*
+data/interim/*
+data/processed/*
+models/*
+reports/*.txt
+reports/figures/*
+!**/.gitkeep
+
+# Notebooks scratch
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
