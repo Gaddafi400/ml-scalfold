@@ -36,10 +36,3 @@ uv sync --extra dev
 uv run pre-commit install
 make test && make train
 ```
-
-## Why this over the official templates
-
-`cookiecutter-data-science` and the FastAPI/Django templates are great to study,
-but this one encodes *your* defaults so you stop re-deciding structure every time.
-Consider [copier](https://copier.readthedocs.io/) instead if you want to push
-template updates into already-generated projects later.
